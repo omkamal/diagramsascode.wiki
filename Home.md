@@ -36,7 +36,7 @@ fraction of the time.. As with any publication, there may be errors, typos, or s
   - **Error**: Describe the error here.
   - **Correction**: Suggested correction or clarification.
 
-(Repeat the format for each error.)
+[File an Error](Errata-List)
 
 ---
 

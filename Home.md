@@ -30,13 +30,13 @@ fraction of the time.. As with any publication, there may be errors, typos, or s
 
 ---
 
-### **Errata List**(https://github.com/omkamal/diagramsascode/wiki/Errata-List)
+### **Errata List**
 
 - **Page xx**: 
   - **Error**: Describe the error here.
   - **Correction**: Suggested correction or clarification.
 
-[File an Error]
+[File an Error](https://github.com/omkamal/diagramsascode/wiki/Errata-List)
 
 ---
 

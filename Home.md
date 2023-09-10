@@ -1,6 +1,6 @@
-## **Book Errata Wiki**
+## **Diagrams as Code Errata Wiki**
 
-This wiki aims to list and discuss any errors or points of confusion found in [Book Title]. Feel free to add any mistakes you've identified or to comment on existing entries.
+This wiki aims to list and discuss any errors or points of confusion found in Diagrams. Feel free to add any mistakes you've identified or to comment on existing entries.
 
 ---
 
@@ -15,7 +15,10 @@ This wiki aims to list and discuss any errors or points of confusion found in [B
 
 ### **Introduction**
 
-[Book Title] was published on [Date] and covers [Topics]. As with any publication, there may be errors, typos, or sections that could benefit from further clarification. This wiki serves as a platform for readers to list, discuss, and clarify any such points.
+**Diagrams as Code** was published on Sep 2023 and it delves into how the concepts above perfectly match the power of Generative AI (GenAI) and Large Language Models (LLMs). Generating entire documents or intricately detailed diagrams using
+Artificial Intelligence (AI) is set to drive productivity leaps. Instead of spending hours crafting each
+piece manually, we harness AI to produce accurate, comprehensive, and high-quality content in a
+fraction of the time.. As with any publication, there may be errors, typos, or sections that could benefit from further clarification. This wiki serves as a platform for readers to list, discuss, and clarify any such points.
 
 ---
 
